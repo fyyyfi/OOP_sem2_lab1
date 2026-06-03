@@ -1,0 +1,19 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DB credentials
+config.py
+"@ | Set-Content .gitignore
