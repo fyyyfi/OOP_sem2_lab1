@@ -17,8 +17,13 @@ class Database:
     def get_connection(cls):
         if cls._connection is None or cls._connection.closed:
             try:
-                cls._connection = psycopg2.connect(**config.DB_CONFIG)
+                cls._connection = psycopg2.connect(
+                    **config.DB_CONFIG,
+                    options="-c client_encoding=UTF8"
+                )
                 cls._connection.autocommit = True
+                # Явно встановлюємо кодування
+                cls._connection.set_client_encoding('UTF8')
                 logger.info("Database connection established")
             except psycopg2.Error as e:
                 logger.error(f"Database connection error: {e}")

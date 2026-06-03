@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{% if request %}Редагувати заявку{% else %}Нова заявка{% endif %}</h1>
+<div class="card">
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+    <form method="POST"
+        action="{% if request %}/requests/{{ request.id }}/edit{% else %}/requests/new{% endif %}">
+        <div class="form-group">
+            <label>Тип робіт</label>
+            <select name="work_type" required>
+                <option value="">— Оберіть тип —</option>
+                {% for wt in ['Електричні', 'Сантехнічні', 'Будівельні', 'Інше'] %}
+                    <option value="{{ wt }}"
+                        {% if request and request.work_type == wt %}selected{% endif %}>
+                        {{ wt }}
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Об'єм робіт</label>
+            <textarea name="work_volume" rows="4" required
+                placeholder="Опишіть детально що потрібно зробити">
+                {{- request.work_volume if request else '' -}}
+            </textarea>
+        </div>
+        <div class="form-group">
+            <label>Бажаний час виконання</label>
+            <input type="datetime-local" name="preferred_time" required
+                value="{{ request.preferred_time if request else '' }}">
+        </div>
+        <button type="submit" class="btn btn-success">
+            {% if request %}Зберегти{% else %}Подати заявку{% endif %}
+        </button>
+        <a href="/requests" class="btn btn-primary mt-16">Скасувати</a>
+    </form>
+</div>
+{% endblock %}

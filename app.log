@@ -1,0 +1,202 @@
+2026-06-03 13:11:41,378 [INFO] __main__: All routes registered
+2026-06-03 13:11:41,473 [INFO] app.db.connection: Database connection established
+2026-06-03 13:11:41,478 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:12:33,524 [INFO] __main__: All routes registered
+2026-06-03 13:12:33,599 [INFO] app.db.connection: Database connection established
+2026-06-03 13:12:33,602 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:12:33,616 [INFO] __main__: Server started at http://localhost:8888
+2026-06-03 13:12:33,616 [INFO] __main__: Press Ctrl+C to stop
+2026-06-03 13:12:39,284 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:12:39,350 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:12:39,541 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-03 13:12:39,853 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:13:14,420 [INFO] app.core.session: Session created for user: dispatcher1
+2026-06-03 13:13:14,420 [INFO] app.controllers.auth_controller: User logged in: dispatcher1
+2026-06-03 13:13:14,420 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:13:14,735 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:13:15,086 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:13:15,306 [WARNING] app.core.router: No route found: GET /favicon.ico
+2026-06-03 13:13:15,306 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+2026-06-03 13:14:17,459 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:14:18,964 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:14:19,982 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:14:21,160 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:14:24,787 [INFO] app.core.session: Session deleted: d46bcc2a-52dc-4fa5-9b43-9bafdeb19411
+2026-06-03 13:14:24,787 [INFO] app.core.handler: 127.0.0.1 - "GET /logout HTTP/1.1" 302 -
+2026-06-03 13:14:25,089 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:15:58,697 [INFO] __main__: Server stopped
+2026-06-03 13:15:58,698 [INFO] app.db.connection: Database connection closed
+2026-06-03 13:16:06,952 [INFO] __main__: All routes registered
+2026-06-03 13:16:07,127 [INFO] app.db.connection: Database connection established
+2026-06-03 13:16:07,130 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:16:07,145 [INFO] __main__: Server started at http://localhost:8888
+2026-06-03 13:16:07,145 [INFO] __main__: Press Ctrl+C to stop
+2026-06-03 13:16:10,408 [INFO] app.core.handler: 127.0.0.1 - code 501, message Unsupported method ('GET')
+2026-06-03 13:16:10,408 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 501 -
+2026-06-03 13:17:36,754 [INFO] __main__: All routes registered
+2026-06-03 13:17:36,859 [INFO] app.db.connection: Database connection established
+2026-06-03 13:17:36,863 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:17:36,871 [INFO] __main__: Server started at http://localhost:8888
+2026-06-03 13:17:36,871 [INFO] __main__: Press Ctrl+C to stop
+2026-06-03 13:17:40,562 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:17:40,596 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:18:42,143 [INFO] app.core.session: Session created for user: tenant1
+2026-06-03 13:18:42,144 [INFO] app.controllers.auth_controller: User logged in: tenant1
+2026-06-03 13:18:42,145 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:18:42,154 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:18:42,401 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:18:45,739 [INFO] app.core.handler: 127.0.0.1 - "GET /requests/new HTTP/1.1" 200 -
+2026-06-03 13:18:56,217 [INFO] app.controllers.request_controller: New request created by user 2
+2026-06-03 13:18:56,217 [INFO] app.core.handler: 127.0.0.1 - "POST /requests/new HTTP/1.1" 302 -
+2026-06-03 13:18:56,223 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:26:02,982 [INFO] __main__: Server stopped
+2026-06-03 13:26:02,983 [INFO] app.db.connection: Database connection closed
+2026-06-03 13:26:06,242 [INFO] __main__: All routes registered
+2026-06-03 13:26:06,314 [INFO] app.db.connection: Database connection established
+2026-06-03 13:26:06,317 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:26:06,330 [INFO] __main__: Server started at http://localhost:8888
+2026-06-03 13:26:06,330 [INFO] __main__: Press Ctrl+C to stop
+2026-06-03 13:26:09,851 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:26:09,885 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:26:19,767 [INFO] app.core.session: Session created for user: dispatcher1
+2026-06-03 13:26:19,767 [INFO] app.controllers.auth_controller: User logged in: dispatcher1
+2026-06-03 13:26:19,768 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:26:20,070 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:26:20,393 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:26:26,786 [INFO] app.core.handler: 127.0.0.1 - "GET /requests/1/edit HTTP/1.1" 200 -
+2026-06-03 13:26:28,486 [INFO] app.controllers.request_controller: Request 1 updated
+2026-06-03 13:26:28,486 [INFO] app.core.handler: 127.0.0.1 - "POST /requests/1/edit HTTP/1.1" 302 -
+2026-06-03 13:26:28,800 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:26:31,016 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:26:32,507 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:26:36,209 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:26:38,056 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:26:41,934 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:26:43,307 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:26:45,848 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:27:20,629 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:27:21,564 [INFO] app.core.handler: 127.0.0.1 - "GET /teams/new HTTP/1.1" 200 -
+2026-06-03 13:27:33,674 [INFO] app.controllers.team_controller: Team 1 created for request 1
+2026-06-03 13:27:33,674 [INFO] app.core.handler: 127.0.0.1 - "POST /teams/new HTTP/1.1" 302 -
+2026-06-03 13:27:33,981 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:27:36,225 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:27:37,950 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:27:46,950 [INFO] app.controllers.workplan_controller: Work plan created for team 1
+2026-06-03 13:27:46,950 [INFO] app.core.handler: 127.0.0.1 - "POST /work-plan/new HTTP/1.1" 302 -
+2026-06-03 13:27:47,271 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:27:51,137 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:27:54,423 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:27:55,576 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:27:58,687 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:27:59,557 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:28:02,273 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:28:06,174 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:28:30,266 [INFO] app.core.session: Session deleted: 3ef690c9-c109-412a-9deb-217e7c4273b6
+2026-06-03 13:28:30,266 [INFO] app.core.handler: 127.0.0.1 - "GET /logout HTTP/1.1" 302 -
+2026-06-03 13:28:30,575 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:28:47,092 [INFO] app.core.session: Session created for user: tenant1
+2026-06-03 13:28:47,092 [INFO] app.controllers.auth_controller: User logged in: tenant1
+2026-06-03 13:28:47,093 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:28:47,105 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:28:47,346 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:28:50,550 [INFO] app.core.handler: 127.0.0.1 - "GET /requests/new HTTP/1.1" 200 -
+2026-06-03 13:29:01,894 [INFO] app.controllers.request_controller: New request created by user 2
+2026-06-03 13:29:01,894 [INFO] app.core.handler: 127.0.0.1 - "POST /requests/new HTTP/1.1" 302 -
+2026-06-03 13:29:01,900 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:29:05,491 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 302 -
+2026-06-03 13:29:05,623 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:29:05,737 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:29:05,939 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 302 -
+2026-06-03 13:29:06,072 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:29:06,249 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:29:09,861 [INFO] app.core.session: Session deleted: b0650361-a79c-4970-9894-9906e85940c4
+2026-06-03 13:29:09,861 [INFO] app.core.handler: 127.0.0.1 - "GET /logout HTTP/1.1" 302 -
+2026-06-03 13:29:10,172 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:29:16,776 [INFO] app.core.session: Session created for user: dispatcher1
+2026-06-03 13:29:16,777 [INFO] app.controllers.auth_controller: User logged in: dispatcher1
+2026-06-03 13:29:16,777 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:29:16,789 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:29:17,031 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:29:22,590 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:29:23,808 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:29:28,923 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:29:32,229 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:29:33,203 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:29:39,061 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:29:41,092 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:29:41,791 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:29:42,093 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:30:17,907 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:30:19,422 [INFO] app.core.handler: 127.0.0.1 - "GET /requests/2/edit HTTP/1.1" 200 -
+2026-06-03 13:30:23,771 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:30:24,591 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:30:27,286 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:32:06,678 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:32:07,768 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:32:08,793 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:32:11,886 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:32:13,086 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:32:17,013 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:32:21,932 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:32:22,871 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:32:51,533 [INFO] __main__: All routes registered
+2026-06-03 13:32:51,637 [INFO] app.db.connection: Database connection established
+2026-06-03 13:32:51,639 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:32:51,648 [INFO] __main__: Server started at http://localhost:8888
+2026-06-03 13:32:51,648 [INFO] __main__: Press Ctrl+C to stop
+2026-06-03 13:33:01,898 [INFO] __main__: Server stopped
+2026-06-03 13:33:01,898 [INFO] app.db.connection: Database connection closed
+2026-06-03 13:33:02,213 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 302 -
+2026-06-03 13:33:02,563 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:33:07,290 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 302 -
+2026-06-03 13:33:07,592 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:33:15,090 [INFO] app.core.session: Session created for user: dispatcher1
+2026-06-03 13:33:15,091 [INFO] app.controllers.auth_controller: User logged in: dispatcher1
+2026-06-03 13:33:15,092 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:33:15,104 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:33:15,354 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:33:17,730 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:33:18,798 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:33:28,954 [INFO] app.controllers.workplan_controller: Work plan created for team 1
+2026-06-03 13:33:28,954 [INFO] app.core.handler: 127.0.0.1 - "POST /work-plan/new HTTP/1.1" 302 -
+2026-06-03 13:33:29,253 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:33:31,267 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:38:47,956 [INFO] __main__: Server stopped
+2026-06-03 13:38:47,956 [INFO] app.db.connection: Database connection closed
+2026-06-03 13:38:52,973 [INFO] __main__: All routes registered
+2026-06-03 13:38:53,047 [INFO] app.db.connection: Database connection established
+2026-06-03 13:38:53,050 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-03 13:38:53,050 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:38:53,063 [INFO] __main__: Server started at http://localhost:8888
+2026-06-03 13:38:53,064 [INFO] __main__: Press Ctrl+C to stop
+2026-06-03 13:38:56,307 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:38:56,320 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:39:03,157 [INFO] app.models.base: [UserDAO] find_by_username username=dispatcher1
+2026-06-03 13:39:03,158 [INFO] app.core.session: Session created for user: dispatcher1
+2026-06-03 13:39:03,158 [INFO] app.controllers.auth_controller: User logged in: dispatcher1
+2026-06-03 13:39:03,159 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:39:03,474 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:39:03,799 [INFO] app.models.base: [RequestDAO] get_all 
+2026-06-03 13:39:03,816 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:39:06,895 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:39:11,173 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:39:14,449 [ERROR] app.core.handler: Handler error: RequestDAO.get_all() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\Katerina\Desktop\lab1\app\core\handler.py", line 89, in _handle
+    handler_func(self, session=session, session_id=session_id, **params)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Katerina\Desktop\lab1\app\controllers\team_controller.py", line 25, in team_new_get
+    requests = RequestDAO.get_all()
+TypeError: RequestDAO.get_all() missing 1 required positional argument: 'self'
+2026-06-03 13:39:14,451 [INFO] app.core.handler: 127.0.0.1 - "GET /teams/new HTTP/1.1" 500 -
+2026-06-03 13:39:17,484 [ERROR] app.core.handler: Handler error: RequestDAO.get_all() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\Katerina\Desktop\lab1\app\core\handler.py", line 89, in _handle
+    handler_func(self, session=session, session_id=session_id, **params)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Katerina\Desktop\lab1\app\controllers\team_controller.py", line 25, in team_new_get
+    requests = RequestDAO.get_all()
+TypeError: RequestDAO.get_all() missing 1 required positional argument: 'self'
+2026-06-03 13:39:17,485 [INFO] app.core.handler: 127.0.0.1 - "GET /teams/new HTTP/1.1" 500 -
+2026-06-03 13:42:09,288 [INFO] __main__: Server stopped
+2026-06-03 13:42:09,289 [INFO] app.db.connection: Database connection closed

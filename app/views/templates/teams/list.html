@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Бригади</h1>
+<a href="/teams/new" class="btn btn-primary">+ Нова бригада</a>
+<br><br>
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Назва бригади</th>
+            <th>Заявка</th>
+            <th>Дата створення</th>
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for t in teams %}
+        <tr>
+            <td>{{ t.id }}</td>
+            <td>{{ t.name }}</td>
+            <td>{{ t.request_work_type or '—' }}</td>
+            <td>{{ t.created_at }}</td>
+            <td>
+                <form method="POST" action="/teams/{{ t.id }}/delete" style="display:inline">
+                    <button type="submit" class="btn btn-danger"
+                        onclick="return confirm('Видалити бригаду?')">Видалити</button>
+                </form>
+            </td>
+        </tr>
+        {% else %}
+        <tr><td colspan="5" style="text-align:center">Бригад немає</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

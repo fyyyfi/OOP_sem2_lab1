@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Нова бригада</h1>
+<div class="card">
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+    <form method="POST" action="/teams/new">
+        <div class="form-group">
+            <label>Назва бригади</label>
+            <input type="text" name="name" required placeholder="Наприклад: Бригада №1">
+        </div>
+        <div class="form-group">
+            <label>Заявка</label>
+            <select name="request_id" required>
+                <option value="">— Оберіть заявку —</option>
+                {% for r in requests %}
+                    <option value="{{ r.id }}">
+                        #{{ r.id }} — {{ r.work_type }} ({{ r.tenant_name }})
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Спеціалісти (можна обрати декількох)</label>
+            <select name="specialist_ids" multiple size="5"
+                style="height:auto"
+                onchange="updateHidden(this)">
+                {% for s in specialists %}
+                    <option value="{{ s.id }}">
+                        {{ s.full_name }} — {{ s.specialization }}
+                    </option>
+                {% endfor %}
+            </select>
+            <input type="hidden" name="specialist_ids" id="specialist_ids_hidden">
+            <small>Утримуйте Ctrl для вибору декількох</small>
+        </div>
+        <button type="submit" class="btn btn-success">Створити бригаду</button>
+        <a href="/teams" class="btn btn-primary mt-16">Скасувати</a>
+    </form>
+</div>
+<script>
+function updateHidden(select) {
+    const selected = Array.from(select.selectedOptions).map(o => o.value);
+    document.getElementById('specialist_ids_hidden').value = selected.join(',');
+}
+</script>
+{% endblock %}

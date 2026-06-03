@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Додати до плану робіт</h1>
+<div class="card">
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+    <form method="POST" action="/work-plan/new">
+        <div class="form-group">
+            <label>Бригада</label>
+            <select name="team_id" required>
+                <option value="">— Оберіть бригаду —</option>
+                {% for t in teams %}
+                    <option value="{{ t.id }}">{{ t.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Заявка</label>
+            <select name="request_id" required>
+                <option value="">— Оберіть заявку —</option>
+                {% for r in requests %}
+                    <option value="{{ r.id }}">
+                        #{{ r.id }} — {{ r.work_type }} ({{ r.tenant_name }})
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Запланований час</label>
+            <input type="datetime-local" name="scheduled_time" required>
+        </div>
+        <div class="form-group">
+            <label>Примітки</label>
+            <textarea name="notes" rows="3"
+                placeholder="Додаткова інформація (необов'язково)"></textarea>
+        </div>
+        <button type="submit" class="btn btn-success">Зберегти</button>
+        <a href="/work-plan" class="btn btn-primary mt-16">Скасувати</a>
+    </form>
+</div>
+{% endblock %}

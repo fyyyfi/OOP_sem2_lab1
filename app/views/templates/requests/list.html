@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Заявки</h1>
+{% if session.role == 'tenant' %}
+    <a href="/requests/new" class="btn btn-primary">+ Нова заявка</a>
+{% endif %}
+<br><br>
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Тип робіт</th>
+            <th>Об'єм</th>
+            <th>Бажаний час</th>
+            <th>Статус</th>
+            {% if session.role == 'dispatcher' %}<th>Мешканець</th>{% endif %}
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for r in requests %}
+        <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.work_type }}</td>
+            <td>{{ r.work_volume }}</td>
+            <td>{{ r.preferred_time }}</td>
+            <td>
+                <span class="badge badge-{{ r.status }}">
+                    {% if r.status == 'pending' %}Очікує
+                    {% elif r.status == 'assigned' %}Призначено
+                    {% else %}Виконано{% endif %}
+                </span>
+            </td>
+            {% if session.role == 'dispatcher' %}
+                <td>{{ r.tenant_name }}</td>
+            {% endif %}
+            <td>
+    {% if r.status == 'pending' and session.role == 'tenant' %}
+        <a href="/requests/{{ r.id }}/edit" class="btn btn-primary">Редагувати</a>
+        <form method="POST" action="/requests/{{ r.id }}/delete" style="display:inline">
+            <button type="submit" class="btn btn-danger"
+                onclick="return confirm('Видалити заявку?')">Видалити</button>
+        </form>
+    {% endif %}
+</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="7" style="text-align:center">Заявок немає</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

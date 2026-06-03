@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>План робіт</h1>
+<a href="/work-plan/new" class="btn btn-primary">+ Додати до плану</a>
+<br><br>
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Бригада</th>
+            <th>Тип робіт</th>
+            <th>Мешканець</th>
+            <th>Запланований час</th>
+            <th>Примітки</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for p in plans %}
+        <tr>
+            <td>{{ p.id }}</td>
+            <td>{{ p.team_name }}</td>
+            <td>{{ p.work_type }}</td>
+            <td>{{ p.tenant_name }}</td>
+            <td>{{ p.scheduled_time }}</td>
+            <td>{{ p.notes or '—' }}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="6" style="text-align:center">План порожній</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
