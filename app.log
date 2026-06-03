@@ -200,3 +200,26 @@ TypeError: RequestDAO.get_all() missing 1 required positional argument: 'self'
 2026-06-03 13:39:17,485 [INFO] app.core.handler: 127.0.0.1 - "GET /teams/new HTTP/1.1" 500 -
 2026-06-03 13:42:09,288 [INFO] __main__: Server stopped
 2026-06-03 13:42:09,289 [INFO] app.db.connection: Database connection closed
+2026-06-03 13:42:11,243 [INFO] __main__: All routes registered
+2026-06-03 13:42:11,313 [INFO] app.db.connection: Database connection established
+2026-06-03 13:42:11,317 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-03 13:42:11,317 [INFO] __main__: Passwords checked and updated
+2026-06-03 13:42:11,327 [INFO] __main__: Server started at http://localhost:8888
+2026-06-03 13:42:11,327 [INFO] __main__: Press Ctrl+C to stop
+2026-06-03 13:42:15,617 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:42:15,656 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-03 13:42:23,815 [INFO] app.models.base: [UserDAO] find_by_username username=dispatcher1
+2026-06-03 13:42:23,816 [INFO] app.core.session: Session created for user: dispatcher1
+2026-06-03 13:42:23,816 [INFO] app.controllers.auth_controller: User logged in: dispatcher1
+2026-06-03 13:42:23,817 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-03 13:42:24,132 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-03 13:42:24,465 [INFO] app.models.base: [RequestDAO] get_all 
+2026-06-03 13:42:24,478 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-03 13:42:26,963 [INFO] app.core.handler: 127.0.0.1 - "GET /teams HTTP/1.1" 200 -
+2026-06-03 13:42:27,855 [INFO] app.models.base: [RequestDAO] get_all 
+2026-06-03 13:42:27,860 [INFO] app.core.handler: 127.0.0.1 - "GET /teams/new HTTP/1.1" 200 -
+2026-06-03 13:42:38,218 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan HTTP/1.1" 200 -
+2026-06-03 13:42:39,879 [INFO] app.models.base: [RequestDAO] get_all 
+2026-06-03 13:42:39,882 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
+2026-06-03 13:42:42,076 [INFO] app.models.base: [RequestDAO] get_all 
+2026-06-03 13:42:42,077 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
