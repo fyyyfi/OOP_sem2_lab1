@@ -4,18 +4,16 @@ from app.db.connection import get_cursor
 
 logger = logging.getLogger(__name__)
 
-
 class User:
     def __init__(self, id, username, password, role, full_name, created_at=None):
         self.id = id
         self.username = username
-        self.__password = password  # інкапсуляція — приватне поле
+        self.__password = password
         self.role = role
         self.full_name = full_name
         self.created_at = created_at
 
     def check_password(self, password: str) -> bool:
-        """Інкапсуляція — пароль перевіряється через метод"""
         return self.__password == password
 
     def get_password(self) -> str:
@@ -23,7 +21,6 @@ class User:
 
     def __repr__(self):
         return f"<User id={self.id} username={self.username} role={self.role}>"
-
 
 class UserDAO(BaseDAO):
     def get_all(self):
@@ -56,4 +53,18 @@ class UserDAO(BaseDAO):
             return User(**row) if row else None
         except Exception as e:
             logger.error(f"UserDAO.find_by_username error: {e}")
+            raise
+
+    def create(self, username: str, password_hash: str, role: str, full_name: str) -> int:
+        try:
+            cursor = get_cursor()
+            cursor.execute("""
+                INSERT INTO users (username, password, role, full_name)
+                VALUES (%s, %s, %s, %s)
+                RETURNING id
+            """, (username, password_hash, role, full_name))
+            self.log_operation("create", f"username={username}")
+            return cursor.fetchone()['id']
+        except Exception as e:
+            logger.error(f"UserDAO.create error: {e}")
             raise

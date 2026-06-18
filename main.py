@@ -2,7 +2,6 @@ import logging
 import sys
 from http.server import HTTPServer
 
-# Налаштування логування
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s [%(levelname)s] %(name)s: %(message)s',
@@ -14,11 +13,10 @@ logging.basicConfig(
 
 logger = logging.getLogger(__name__)
 
-
 def register_routes():
     from app.core.router import router
     from app.controllers.auth_controller import (
-        login_get, login_post, logout_get
+        login_get, login_post, logout_get, register_get, register_post
     )
     from app.controllers.request_controller import (
         requests_list, request_new_get, request_new_post,
@@ -34,6 +32,8 @@ def register_routes():
     # Auth
     router.get('/login', login_get)
     router.post('/login', login_post)
+    router.get('/register', register_get)
+    router.post('/register', register_post)
     router.get('/logout', logout_get)
 
     # Головна сторінка — редірект на заявки
@@ -60,7 +60,6 @@ def register_routes():
 
     logger.info("All routes registered")
 
-
 def update_user_passwords():
     import hashlib
     from app.db.connection import get_cursor
@@ -81,7 +80,6 @@ def update_user_passwords():
             )
     logger.info("Passwords checked and updated")
 
-
 def main():
     import config
     from app.core.handler import AppHandler
@@ -101,7 +99,6 @@ def main():
         logger.info("Server stopped")
         from app.db.connection import Database
         Database.close()
-
 
 if __name__ == '__main__':
     main()

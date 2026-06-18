@@ -7,7 +7,6 @@ from http.server import BaseHTTPRequestHandler
 from http.cookies import SimpleCookie
 import urllib.parse
 import logging
-import sys
 import os
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
@@ -15,7 +14,6 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..',
 from app.core.session import get_session, get_session_id_from_cookie
 
 logger = logging.getLogger(__name__)
-
 
 class AppHandler(BaseHTTPRequestHandler):
 
@@ -74,7 +72,8 @@ class AppHandler(BaseHTTPRequestHandler):
         path = self._get_path()
         session, session_id = self._get_session()
 
-        public_paths = ['/login', '/logout']
+        # ОСЬ ТУТ ДОДАНО ДОЗВІЛ НА РЕЄСТРАЦІЮ
+        public_paths = ['/login', '/logout', '/register']
         if path not in public_paths and session is None:
             self.send_redirect('/login')
             return

@@ -223,3 +223,176 @@ TypeError: RequestDAO.get_all() missing 1 required positional argument: 'self'
 2026-06-03 13:42:39,882 [INFO] app.core.handler: 127.0.0.1 - "GET /work-plan/new HTTP/1.1" 200 -
 2026-06-03 13:42:42,076 [INFO] app.models.base: [RequestDAO] get_all 
 2026-06-03 13:42:42,077 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-18 15:01:28,684 [INFO] __main__: All routes registered
+2026-06-18 15:01:28,685 [ERROR] app.models.user: UserDAO.get_all error: module 'config' has no attribute 'DB_CONFIG'
+2026-06-18 15:04:22,630 [INFO] __main__: All routes registered
+2026-06-18 15:04:22,650 [ERROR] app.db.connection: Database connection error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "lab1_db" does not exist
+
+2026-06-18 15:04:22,650 [ERROR] app.models.user: UserDAO.get_all error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "lab1_db" does not exist
+
+2026-06-18 15:12:43,714 [INFO] __main__: All routes registered
+2026-06-18 15:12:43,733 [INFO] app.db.connection: Database connection established
+2026-06-18 15:12:43,735 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 15:12:43,735 [INFO] __main__: Passwords checked and updated
+2026-06-18 15:12:46,981 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 15:12:46,981 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 15:12:56,196 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 15:12:56,203 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 15:12:56,504 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 15:19:40,831 [INFO] __main__: All routes registered
+2026-06-18 15:19:40,849 [INFO] app.db.connection: Database connection established
+2026-06-18 15:19:40,851 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 15:19:40,852 [INFO] __main__: Passwords checked and updated
+2026-06-18 15:19:40,856 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 15:19:40,856 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 15:19:45,530 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 15:19:45,540 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 15:19:54,716 [INFO] app.models.base: [UserDAO] find_by_username username=tenant1
+2026-06-18 15:19:54,716 [WARNING] app.controllers.auth_controller: Failed login attempt: tenant1
+2026-06-18 15:19:54,717 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 401 -
+2026-06-18 15:20:09,269 [INFO] app.models.base: [UserDAO] find_by_username username=tenant2
+2026-06-18 15:20:09,270 [WARNING] app.controllers.auth_controller: Failed login attempt: tenant2
+2026-06-18 15:20:09,270 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 401 -
+2026-06-18 15:23:05,126 [INFO] __main__: Server stopped
+2026-06-18 15:23:05,128 [INFO] app.db.connection: Database connection closed
+2026-06-18 15:23:09,609 [INFO] __main__: All routes registered
+2026-06-18 15:23:09,627 [INFO] app.db.connection: Database connection established
+2026-06-18 15:23:09,628 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 15:23:09,628 [INFO] __main__: Passwords checked and updated
+2026-06-18 15:23:09,633 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 15:23:09,633 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 15:23:19,925 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 15:23:19,934 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 15:23:31,565 [INFO] app.models.base: [UserDAO] find_by_username username=tenant1
+2026-06-18 15:23:31,565 [WARNING] app.controllers.auth_controller: Failed login attempt: tenant1
+2026-06-18 15:23:31,566 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 401 -
+2026-06-18 15:26:19,920 [INFO] app.models.base: [UserDAO] find_by_username username=dispatcher1
+2026-06-18 15:26:19,920 [WARNING] app.controllers.auth_controller: Failed login attempt: dispatcher1
+2026-06-18 15:26:19,921 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 401 -
+2026-06-18 15:33:39,415 [INFO] __main__: All routes registered
+2026-06-18 15:33:39,430 [INFO] app.db.connection: Database connection established
+2026-06-18 15:33:39,432 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 15:33:39,434 [INFO] __main__: Passwords checked and updated
+2026-06-18 15:33:39,438 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 15:33:39,438 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 15:33:56,131 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 15:33:56,148 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 15:33:56,476 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 15:33:56,480 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 15:34:11,655 [INFO] app.models.base: [UserDAO] find_by_username username=tenant1
+2026-06-18 15:34:11,655 [INFO] app.core.session: Session created for user: tenant1
+2026-06-18 15:34:11,656 [INFO] app.controllers.auth_controller: User logged in: tenant1
+2026-06-18 15:34:11,656 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-18 15:34:11,679 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 15:34:11,687 [INFO] app.models.base: [RequestDAO] get_by_tenant tenant_id=2
+2026-06-18 15:34:11,701 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-18 21:55:25,361 [INFO] __main__: All routes registered
+2026-06-18 21:55:25,382 [INFO] app.db.connection: Database connection established
+2026-06-18 21:55:25,406 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 21:55:25,406 [INFO] __main__: Passwords checked and updated
+2026-06-18 21:55:25,450 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 21:55:25,450 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 21:55:32,124 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 21:55:32,131 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 21:55:42,169 [INFO] app.models.base: [UserDAO] find_by_username username=dispatcher1
+2026-06-18 21:55:42,170 [INFO] app.core.session: Session created for user: dispatcher1
+2026-06-18 21:55:42,170 [INFO] app.controllers.auth_controller: User logged in: dispatcher1
+2026-06-18 21:55:42,170 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-18 21:55:42,173 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 21:55:42,179 [INFO] app.models.base: [RequestDAO] get_all 
+2026-06-18 21:55:42,184 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-18 22:08:49,882 [INFO] __main__: All routes registered
+2026-06-18 22:08:49,900 [INFO] app.db.connection: Database connection established
+2026-06-18 22:08:49,903 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 22:08:49,903 [INFO] __main__: Passwords checked and updated
+2026-06-18 22:08:49,907 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 22:08:49,907 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 22:08:57,717 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 22:08:57,725 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:09:11,286 [INFO] __main__: Server stopped
+2026-06-18 22:09:11,286 [INFO] app.db.connection: Database connection closed
+2026-06-18 22:09:18,488 [INFO] __main__: All routes registered
+2026-06-18 22:09:18,503 [INFO] app.db.connection: Database connection established
+2026-06-18 22:09:18,505 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 22:09:18,505 [INFO] __main__: Passwords checked and updated
+2026-06-18 22:09:18,508 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 22:09:18,508 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 22:09:22,563 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 22:09:22,570 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:09:38,194 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 22:09:38,201 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:15:03,170 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:15:30,330 [INFO] __main__: Server stopped
+2026-06-18 22:15:30,331 [INFO] app.db.connection: Database connection closed
+2026-06-18 22:15:34,023 [INFO] __main__: All routes registered
+2026-06-18 22:15:34,040 [INFO] app.db.connection: Database connection established
+2026-06-18 22:15:34,041 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 22:15:34,041 [INFO] __main__: Passwords checked and updated
+2026-06-18 22:15:34,046 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 22:15:34,046 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 22:15:40,036 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 22:15:40,096 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:18:15,302 [INFO] __main__: Server stopped
+2026-06-18 22:18:15,302 [INFO] app.db.connection: Database connection closed
+2026-06-18 22:18:17,644 [INFO] __main__: All routes registered
+2026-06-18 22:18:17,664 [INFO] app.db.connection: Database connection established
+2026-06-18 22:18:17,666 [INFO] app.models.base: [UserDAO] get_all 
+2026-06-18 22:18:17,667 [INFO] __main__: Passwords checked and updated
+2026-06-18 22:18:17,671 [INFO] __main__: Server started at http://localhost:8888
+2026-06-18 22:18:17,671 [INFO] __main__: Press Ctrl+C to stop
+2026-06-18 22:18:23,970 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 22:18:23,982 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:18:26,172 [INFO] app.core.handler: 127.0.0.1 - "GET /register HTTP/1.1" 200 -
+2026-06-18 22:19:06,934 [INFO] app.models.base: [UserDAO] find_by_username username=zhora00
+2026-06-18 22:19:06,952 [INFO] app.models.base: [UserDAO] create username=zhora00
+2026-06-18 22:19:06,953 [INFO] app.controllers.auth_controller: New user registered: zhora00
+2026-06-18 22:19:06,953 [INFO] app.core.handler: 127.0.0.1 - "POST /register HTTP/1.1" 302 -
+2026-06-18 22:19:06,965 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:07,009 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 -
+2026-06-18 22:19:07,012 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:07,084 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon.png HTTP/1.1" 302 -
+2026-06-18 22:19:07,086 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:07,139 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 22:19:07,142 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:24,266 [INFO] app.core.handler: 127.0.0.1 - "GET /register HTTP/1.1" 200 -
+2026-06-18 22:19:24,305 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 -
+2026-06-18 22:19:24,308 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:24,372 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon.png HTTP/1.1" 302 -
+2026-06-18 22:19:24,375 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:24,429 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 22:19:24,433 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:27,944 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:27,977 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 -
+2026-06-18 22:19:27,980 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:28,042 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon.png HTTP/1.1" 302 -
+2026-06-18 22:19:28,044 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:28,110 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 22:19:28,113 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:37,695 [INFO] app.models.base: [UserDAO] find_by_username username=zhora00
+2026-06-18 22:19:37,696 [INFO] app.core.session: Session created for user: zhora00
+2026-06-18 22:19:37,696 [INFO] app.controllers.auth_controller: User logged in: zhora00
+2026-06-18 22:19:37,696 [INFO] app.core.handler: 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-06-18 22:19:37,705 [INFO] app.core.handler: 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-06-18 22:19:37,718 [INFO] app.models.base: [RequestDAO] get_by_tenant tenant_id=4
+2026-06-18 22:19:37,725 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-18 22:19:38,029 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 -
+2026-06-18 22:19:38,032 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:38,095 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon.png HTTP/1.1" 302 -
+2026-06-18 22:19:38,097 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:38,150 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 22:19:38,154 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:43,634 [INFO] app.models.base: [RequestDAO] get_by_tenant tenant_id=4
+2026-06-18 22:19:43,634 [INFO] app.core.handler: 127.0.0.1 - "GET /requests HTTP/1.1" 200 -
+2026-06-18 22:19:43,652 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 -
+2026-06-18 22:19:43,654 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:43,719 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon.png HTTP/1.1" 302 -
+2026-06-18 22:19:43,720 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:43,775 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 22:19:43,776 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:45,326 [INFO] app.core.handler: 127.0.0.1 - "GET /requests/new HTTP/1.1" 200 -
+2026-06-18 22:19:45,635 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 -
+2026-06-18 22:19:45,638 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:45,702 [INFO] app.core.handler: 127.0.0.1 - "GET /apple-touch-icon.png HTTP/1.1" 302 -
+2026-06-18 22:19:45,704 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-06-18 22:19:45,760 [INFO] app.core.handler: 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 302 -
+2026-06-18 22:19:45,762 [INFO] app.core.handler: 127.0.0.1 - "GET /login HTTP/1.1" 200 -
