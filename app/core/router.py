@@ -20,12 +20,10 @@ class Router:
         self.register('POST', path, handler_func)
 
     def resolve(self, method, path):
-        # Спочатку шукаємо точний збіг
         key = (method.upper(), path)
         if key in self.routes:
             return self.routes[key], {}
 
-        # Потім шукаємо маршрути з параметрами /requests/123
         for (route_method, route_path), handler_func in self.routes.items():
             if route_method != method.upper():
                 continue

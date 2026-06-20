@@ -72,7 +72,6 @@ class AppHandler(BaseHTTPRequestHandler):
         path = self._get_path()
         session, session_id = self._get_session()
 
-        # ОСЬ ТУТ ДОДАНО ДОЗВІЛ НА РЕЄСТРАЦІЮ
         public_paths = ['/login', '/logout', '/register']
         if path not in public_paths and session is None:
             self.send_redirect('/login')

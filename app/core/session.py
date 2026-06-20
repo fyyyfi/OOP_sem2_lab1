@@ -3,7 +3,6 @@ import logging
 
 logger = logging.getLogger(__name__)
 
-# Сесії зберігаються в пам'яті: { session_id: { user_id, username, role } }
 _sessions = {}
 
 
